@@ -1,7 +1,7 @@
 import 'dart:convert';
 import 'package:http/http.dart' as http;
 
-const String apiKey = '7f3926c0178453580ac73433e7106e7b';
+const String apiKey = 'myApiKey';
 
 Future<Map<String, dynamic>> fetchCurrentWeather(String city) async {
   final url = Uri.parse(
